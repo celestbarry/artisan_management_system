@@ -1,0 +1,13 @@
+$kind: http-request
+name: http://localhost:3000/api/auth/me
+description: ""
+url: http://localhost:3000/api/auth/me
+method: GET
+body:
+  type: json
+  content: ""
+auth:
+  type: bearer
+  credentials:
+    token: "{{access_token}}"
+order: 1000

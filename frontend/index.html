@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Artisan Management System</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+
+
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                Artisan Management System
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#artisans">
+                            Find Artisans
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="pages/login.html">
+                            Login
+                        </a>
+                    </li>
+
+                    <li class="nav-item ms-lg-2">
+                        <a class="btn btn-primary" href="pages/register.html">
+                            Get Started
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section class="bg-light py-5">
+
+        <div class="container text-center">
+
+            <h1 class="display-5 fw-bold mb-3">
+                Find Skilled Artisans You Can Trust
+            </h1>
+
+            <p class="lead text-secondary mb-4">
+                Connect with skilled professionals for your everyday repair, maintenance and service needs.
+            </p>
+
+            <a href="#artisans" class="btn btn-primary btn-lg">
+                Find an Artisan
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ARTISAN DIRECTORY SECTION -->
+    <section class="container py-5" id="artisans">
+
+        <div class="text-center mb-4">
+
+            <h2 class="fw-bold">
+                Find the Right Professional
+            </h2>
+
+            <p class="text-secondary">
+                Browse skilled artisans available in your location.
+            </p>
+
+        </div>
+
+
+        <div class="row g-3 mb-5">
+
+            <!-- SEARCH BY TRADE OR NAME -->
+            <div class="col-md-4">
+                <label for="searchInput" class="form-label">
+            Search Artisan
+        </label>
+
+                <input type="text" class="form-control" id="searchInput" placeholder="Enter artisan name or trade">
+            </div>
+
+
+            <!-- FILTER BY TRADE -->
+            <div class="col-md-3">
+                <label for="tradeFilter" class="form-label">
+            Select Trade
+        </label>
+
+                <select class="form-select" id="tradeFilter">
+
+    <option value="">All Trades</option>
+    <option value="Plumber">Plumber</option>
+    <option value="Electrician">Electrician</option>
+    <option value="Painter">Painter</option>
+    <option value="Carpenter">Carpenter</option>
+    <option value="Welder">Welder</option>
+    <option value="Tiler">Tiler</option>
+    <option value="Mechanic">Mechanic</option>
+    <option value="Refrigeration">Refrigeration Technician</option>
+    <option value="Bricks layers">Bricklayers</option>
+    <option value="Other">Other</option>
+
+</select>
+            </div>
+
+
+            <!-- FILTER BY LOCATION -->
+            <div class="col-md-3">
+                <label for="locationFilter" class="form-label">
+            Select Location
+        </label>
+
+                <input type="text" class="form-control" id="locationFilter" placeholder="Enter location">
+            </div>
+
+
+            <!-- SEARCH BUTTON -->
+            <div class="col-md-2 d-flex align-items-end">
+
+                <button type="button" class="btn btn-primary w-100" id="searchButton">
+            Search
+        </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="row g-4" id="artisanList">
+
+            <!-- Artisan cards will be generated here using JavaScript -->
+
+        </div>
+
+        <div id="loadingMessage" class="text-center text-secondary">
+            Loading artisans...
+        </div>
+
+        <div id="emptyMessage" class="text-center text-secondary d-none">
+            No artisans found.
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-4">
+
+        <div class="container">
+
+            <p class="mb-0">
+                &copy; 2026 Artisan Management System. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- CUSTOM JAVASCRIPT -->
+    <script src="assets/js/main.js"></script>
+
+
+
+
+</body>
+
+</html>

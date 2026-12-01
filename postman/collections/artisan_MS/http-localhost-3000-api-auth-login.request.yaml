@@ -1,0 +1,75 @@
+$kind: http-request
+name: http://localhost:3000/api/auth/login
+description: ""
+url: http://localhost:3000/api/auth/login
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\": \"bgsworktest@gmail.com\",\r
+
+    \    \"password\": \"Artisan_management23\"\r
+
+    \    \r
+
+    }"
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: "// Read the login response\r
+
+      const responseData = pm.response.json();\r
+
+      \r
+
+      // Check whether login was successful\r
+
+      if (responseData.success === true) {\r
+
+      \r
+
+      \    // Extract the access token\r
+
+      \    const token = responseData.data.session?.access_token;\r
+
+      \r
+
+      \    if (token) {\r
+
+      \r
+
+      \        // Save the token in the selected environment\r
+
+      \        pm.environment.set(\"access_token\", token);\r
+
+      \r
+
+      \        console.log(\"Login successful.\");\r
+
+      \        console.log(\"Access token saved successfully.\");\r
+
+      \r
+
+      \    } else {\r
+
+      \r
+
+      \        console.log(\"Login succeeded, but no access token was returned.\");\r
+
+      \        console.log(\"Check whether the session is null.\");\r
+
+      \    }\r
+
+      \r
+
+      } else {\r
+
+      \r
+
+      \    console.log(\"Login failed:\", responseData.message);\r
+
+      }"
+    language: text/javascript
+order: 2000

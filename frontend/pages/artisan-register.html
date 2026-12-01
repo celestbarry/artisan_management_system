@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Artisan Registration | Artisan Management System</title>
+
+    <!-- BOOTSTRAP CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CUSTOM CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body class="bg-light">
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <a class="navbar-brand" href="../index.html">
+                Artisan Management System
+            </a>
+
+            <a class="btn btn-outline-light" href="../index.html">
+                Back to Home
+            </a>
+
+        </div>
+    </nav>
+
+    <!-- REGISTRATION FORM -->
+    <main class="container py-5">
+
+        <div class="row justify-content-center">
+
+            <div class="col-md-8 col-lg-7">
+
+                <div class="card shadow-sm border-0">
+
+                    <div class="card-body p-4 p-md-5">
+
+                        <h2 class="text-center mb-2">
+                            Create Artisan Account
+                        </h2>
+
+                        <p class="text-center text-muted mb-4">
+                            Register your professional services here so that clients can find you and connect.
+                        </p>
+
+                        <!-- SUCCESS MESSAGE -->
+                        <div id="successMessage" class="alert alert-success d-none" role="alert">
+                        </div>
+
+                        <!-- ERROR MESSAGE -->
+                        <div id="errorMessage" class="alert alert-danger d-none" role="alert">
+                        </div>
+
+                        <form id="artisanRegisterForm" novalidate>
+
+                            <!-- PERSONAL INFORMATION -->
+                            <h5 class="mb-3">Personal Information</h5>
+
+                            <!-- FULL NAME -->
+                            <div class="mb-3">
+
+                                <label for="artisanName" class="form-label">
+                                    Full Name
+                                </label>
+
+                                <input type="text" class="form-control" id="artisanName" name="name" placeholder="Enter your full name" minlength="2" required>
+
+                                <div class="invalid-feedback">
+                                    Please enter your full name.
+                                </div>
+
+                            </div>
+
+                            <!-- EMAIL -->
+                            <div class="mb-3">
+
+                                <label for="artisanEmail" class="form-label">
+                                    Email Address
+                                </label>
+
+                                <input type="email" class="form-control" id="artisanEmail" name="email" placeholder="Enter your email address" required>
+
+                                <div class="invalid-feedback">
+                                    Please enter a valid email address.
+                                </div>
+
+                            </div>
+
+                            <!-- PHONE -->
+                            <div class="mb-4">
+
+                                <label for="artisanPhone" class="form-label">
+                                    Phone Number
+                                </label>
+
+                                <input type="tel" class="form-control" id="artisanPhone" name="phone" placeholder="Enter your 11-digit phone number" pattern="[0-9]{11}" maxlength="11" required>
+
+                                <div class="invalid-feedback">
+                                    Phone number must contain exactly 11 digits.
+                                </div>
+
+                            </div>
+
+                            <hr>
+
+
+
+
+
+
+
+
+
+
+                            <hr>
+
+                            <!-- ACCOUNT PASSWORD -->
+                            <h5 class="mb-3">Account Password</h5>
+
+                            <!-- PASSWORD -->
+                            <div class="mb-3">
+
+                                <label for="artisanPassword" class="form-label">
+                                    Password
+                                </label>
+
+                                <input type="password" class="form-control" id="artisanPassword" name="password" placeholder="Create a password" minlength="8" required>
+
+                                <div class="invalid-feedback">
+                                    Password must contain at least 8 characters.
+                                </div>
+
+                            </div>
+
+                            <!-- CONFIRM PASSWORD -->
+                            <div class="mb-4">
+
+                                <label for="confirmPassword" class="form-label">
+                                    Confirm Password
+                                </label>
+
+                                <input type="password" class="form-control" id="confirmPassword" name="confirmPassword" placeholder="Enter your password again" required>
+
+                                <div class="invalid-feedback">
+                                    Your passwords must match.
+                                </div>
+
+                            </div>
+
+                            <!-- SUBMIT BUTTON -->
+                            <button type="submit" id="registerButton" class="btn btn-primary w-100">
+                                Create Artisan Account
+                            </button>
+
+                        </form>
+
+                        <p class="text-center mt-4 mb-0">
+                            Already registered?
+                            <a href="client-login.html">
+                                Log in here
+                            </a>
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- ARTISAN REGISTRATION JAVASCRIPT -->
+    <script src="../assets/js/artisan-register.js"></script>
+
+</body>
+
+</html>
